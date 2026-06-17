@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Next.js build outputs
+.next/
+out/
+
+# Foundry compiler & deploy outputs
+contracts/out/
+contracts/cache/
+contracts/broadcast/
+
+# Secret configurations
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Local binaries and zips
+bin/
+*.zip
+*.tar.gz
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
